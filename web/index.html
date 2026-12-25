@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TypeScript Exercises · Shayan Noorullah</title>
+<meta name="description" content="43 TypeScript exercises from the PIAIC programme: strings, arrays, objects, conditionals, loops and functions, with the source and a runnable console for each.">
+<link rel="stylesheet" href="base.css"><link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div><h1>TypeScript Exercises</h1><p>Solutions to the PIAIC TypeScript assignment. Read the source and run each one in the browser.</p></div>
+    <span class="badge" id="count"></span>
+  </header>
+  <section class="layout">
+    <aside class="card list">
+      <input id="filter" type="search" placeholder="Filter exercises" aria-label="Filter exercises">
+      <div class="topics" id="topics"></div>
+      <nav id="nav"></nav>
+    </aside>
+    <div class="main">
+      <div class="card">
+        <div class="row between head">
+          <div><div class="muted small" id="crumb"></div><h2 id="title"></h2></div>
+          <div class="row"><button id="prev" aria-label="Previous exercise">←</button><button id="next" aria-label="Next exercise">→</button><button id="run" class="primary">Run</button></div>
+        </div>
+        <div class="seg" role="tablist"><button data-src="ts" class="on">TypeScript</button><button data-src="js">Compiled JavaScript</button></div>
+        <pre class="code" id="code"></pre>
+      </div>
+      <div class="card">
+        <div class="row between"><h2>Console</h2><button id="clear" class="ghost">Clear</button></div>
+        <pre class="out" id="out" aria-live="polite"></pre>
+      </div>
+    </div>
+  </section>
+  <footer class="foot"><span>Shayan Noorullah</span><a href="https://github.com/ShayanNoorullah/PIAIC-Typescript-Assignment">Source on GitHub</a><a href="https://shayannoorullah.tech">Portfolio</a></footer>
+</div>
+<script src="exercises.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

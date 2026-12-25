@@ -1,0 +1,29 @@
+h2{font-size:1.05rem;margin:0}
+.small{font-size:.82rem}
+.between{justify-content:space-between}
+.layout{display:grid;grid-template-columns:270px 1fr;gap:16px;align-items:start}
+.list{padding:14px;position:sticky;top:16px;max-height:calc(100vh - 32px);display:flex;flex-direction:column;gap:10px}
+.list input{width:100%}
+.topics{display:flex;flex-wrap:wrap;gap:6px}
+.topics button{padding:3px 10px;font-size:.78rem;border-radius:999px}
+.topics button.on{background:var(--accent);border-color:var(--accent);color:#fff}
+nav{overflow:auto;margin:0 -6px;padding:0 6px}
+nav button{display:flex;gap:10px;width:100%;text-align:left;background:none;border:1px solid transparent;padding:7px 9px;font-size:.9rem}
+nav button .n{color:var(--muted);font-variant-numeric:tabular-nums;min-width:1.6em}
+nav button.on{background:var(--panel2);border-color:var(--line)}
+nav button.on .n{color:var(--accent)}
+.main{display:grid;gap:16px;min-width:0}
+.head{margin-bottom:12px;align-items:flex-start}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:9px;overflow:hidden;margin-bottom:10px}
+.seg button{border:0;border-radius:0;background:none;padding:6px 12px;font-size:.85rem}
+.seg button.on{background:var(--panel2);color:var(--accent)}
+pre{margin:0;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.86rem;line-height:1.6;border-radius:10px;padding:14px 16px;overflow:auto}
+.code{background:var(--panel2);border:1px solid var(--line);max-height:460px;counter-reset:ln}
+.code .l{display:block;counter-increment:ln;padding-left:2.6em;position:relative;white-space:pre}
+.code .l::before{content:counter(ln);position:absolute;left:0;width:1.8em;text-align:right;color:var(--muted);opacity:.55}
+.k{color:#c792ea}.s{color:#c3e88d}.c{color:var(--muted);font-style:italic}.d{color:#f78c6c}.f{color:#82aaff}.t{color:#ffcb6b}
+@media (prefers-color-scheme:light){.k{color:#7c3aed}.s{color:#15803d}.d{color:#c2410c}.f{color:#1d4ed8}.t{color:#a16207}}
+.out{background:#07090d;color:#d6dbe6;min-height:120px;max-height:360px;white-space:pre-wrap;word-break:break-word}
+.out .err{color:#ff8a8a}.out .meta{color:#6b7385}
+button.ghost{background:none;padding:4px 10px;font-size:.82rem}
+@media (max-width:860px){.layout{grid-template-columns:1fr}.list{position:static;max-height:none}nav{max-height:260px}}
