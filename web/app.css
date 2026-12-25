@@ -1,7 +1,7 @@
 h2{font-size:1.05rem;margin:0}
 .small{font-size:.82rem}
 .between{justify-content:space-between}
-.layout{display:grid;grid-template-columns:270px 1fr;gap:16px;align-items:start}
+.layout{display:grid;grid-template-columns:270px minmax(0,1fr);gap:16px;align-items:start}
 .list{padding:14px;position:sticky;top:16px;max-height:calc(100vh - 32px);display:flex;flex-direction:column;gap:10px}
 .list input{width:100%}
 .topics{display:flex;flex-wrap:wrap;gap:6px}
@@ -12,7 +12,7 @@ nav button{display:flex;gap:10px;width:100%;text-align:left;background:none;bord
 nav button .n{color:var(--muted);font-variant-numeric:tabular-nums;min-width:1.6em}
 nav button.on{background:var(--panel2);border-color:var(--line)}
 nav button.on .n{color:var(--accent)}
-.main{display:grid;gap:16px;min-width:0}
+.main{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;min-width:0}
 .head{margin-bottom:12px;align-items:flex-start}
 .seg{display:inline-flex;border:1px solid var(--line);border-radius:9px;overflow:hidden;margin-bottom:10px}
 .seg button{border:0;border-radius:0;background:none;padding:6px 12px;font-size:.85rem}
